@@ -1,12 +1,40 @@
 {
-  "updatedAt": "2026-12-17T14:56:42.798Z",
+  "updatedAt": "2026-12-18T14:47:15.586Z",
   "items": [
     {
-      "title": "Confira as vagas de emprego disponíveis na Agência do Trabalhador",
-      "source": "Prefeitura Municipal de Foz do Iguaçu",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHdHcmZudl9TU0dIRTBCYVdVal9pSl91d0FpVlAzTFFvRU1uUVNna1d3SzM5ZjIyanEwWGdQRmRyc1pOZHlLMnVzaU5IRXpoV3F6UXE4emUwZEtCNW1wZ25fZnFxaWtqQWd4eG1aUHZ1dzlqLWxocWM4RE1HWjBLWnBhTzBRaDVQSUpUcE02M3JXTWdVM2ZZd25NUmw?oc=5",
-      "date": "2026-12-17T13:13:32.000Z",
-      "keyword": "manutenção de refrigeração"
+      "title": "Estudantes do IFRS Campus Feliz realizam visita técnica a unidades fabris da Granja Pinheiros",
+      "source": "IFRS",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUkpaM2VfOEdJMFNVbVVfOWhVdElDekp3VzRiTDZhTm9lT0lwS2o0QVZLeXZVWXljQUpSeTRaMHN4QXRadVVBbExSZy1lSThwNGxwcTFxMTFONGpTNktmZURGT2N5bnRIcjZwRERGR2FvZkJDQjFzcllSU01aQ203V3ZsSGN1M2VDYTlldi1sQU8xWk1JVThfNC1GRThlZXZFak5KcjJIUlBIZ0Z2a3cwZkpLeU9Xc2phaWVrXw?oc=5",
+      "date": "2026-12-17T20:04:29.000Z",
+      "keyword": "cadeia do frio"
+    },
+    {
+      "title": "Custo é principal barreira à adoção de IoT via satélite, aponta pesquisa",
+      "source": "TeleSíntese",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmQyZGpTVWMyZmdaR0h2UWR5dU95cTcxU1RCSmYtUWxMUW04ZlhacE1lWUtabnNvUnl2X1VSMU93Q2tmcFY2V0JVdjdaQWFrRFZXVmlldW51Zng5VWxpQ0duay1WVDJMWmoyNlhqc2U1U2w5SjU2MGxYVTkteFFUcDRERnh2eU5JMDlKRmJjR2MtOHR4QjNZQ2o1RG9yaXpo?oc=5",
+      "date": "2026-12-17T19:45:30.000Z",
+      "keyword": "cadeia do frio"
+    },
+    {
+      "title": "Comgás assina primeiro contrato para venda direta de biometano a cliente no mercado cativo",
+      "source": "eixos",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUxNYXB0OVp4NFFuTXpNdEFNdENvNlF2LUExcWtqSXhUNWxUOE5sX1RPZmZIdmtOTU45bWNQdG0yWFNYbHJ4dm52b18wN21iemc1VGNrc0E0WURyNzUzWWNGaHFrcmtwQWtETkd0MWh2NTR4b2NKSElrWUVTWkRXeDFSUmp6cXRCZjN0RUNUVDgwdU4zUGxOMXYxMWQ4N3hkbmpuRVR0SEtKdVloZ3RiVWxsNWRKbEFjX0hZdUFpMENPeGtmQmg2V1hSallBTVdfajZGWGRB?oc=5",
+      "date": "2026-12-17T18:28:40.000Z",
+      "keyword": "refrigeração industrial"
+    },
+    {
+      "title": "Prefeitura e Governo do Estado oferecem curso gratuito de climatização e refrigeração em Ponta Grossa",
+      "source": "Prefeitura Municipal de Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb0lLeDBqV3g3TkdkeHFOSlA3MkRYdl9lekRYRHF6NzBUR0hsQkU2QktUZDl1N2kwcWMxVFFaN3pFOWtrNUJocFgtZzktWFE5RW5fUWo3V1g5WVdiOGVXTXZVTldjYnpLelowOU1HYzRtT3AzY2dIRnJLampmdV9QNERFbjUwQ29ONHNzZ1JmMG5HTzgxeUsybFZLZVM0Ym9NX0ttaGtQdV9od2tabGtRcnZ3eE4zYXFIdVh2OXJVQmF3ajNtV3JLNHZ0el9nVTdtaVVVVmR5cFFRelltd2NyRg?oc=5",
+      "date": "2026-12-17T13:04:00.000Z",
+      "keyword": "refrigeração comercial"
+    },
+    {
+      "title": "Agenda do fim de semana em Cabo Frio (18 a 20/12): Manhãs de Natal no Mart, aulão na Praia do Forte e previsão do tempo",
+      "source": "ABIH-RJ",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQejB3Ny1mSHJ3c21RWlJZWW5Pb2p0ODl1LW9fOEFmQjlReWY4dkoyX3R4LTA5bHZsYUFoOW1CTDFHbVJIcnBUNE5YVWFVQmNkTGRrUmhnTjJZWUZleTJXMGNlVTE2MHlnNG1Scm9nWndtVjNuRkJ6aXR6dTd0b2N6VlN4Q0pDRVlral9F?oc=5",
+      "date": "2026-12-17T12:04:45.000Z",
+      "keyword": "frio alimentar"
     },
     {
       "title": "Nova aveia combina produção de grãos e forragem",
@@ -14,20 +42,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDhRV1NYb0dROWhUc24xVzVJY2c1LWhNNmV5blFqWHZuR0lHeEkySVhZeTEtNzlRaERvby1SLWt3WmpqQ01WbG9DcVVZNl9EY2s3azlvTGVrSGt2VHQzb05hMjd4ZlRCUGF0dWp1d1VyLVFwbDQySG1FTS1fdTJHcmpwSlhMOThnX004NDZJcWVqMEpOUFZDTTJ2VVQ?oc=5",
       "date": "2026-12-17T11:31:00.000Z",
       "keyword": "frio alimentar"
-    },
-    {
-      "title": "RJ deve pagar R$ 200 mil por danos coletivos por ambiente degradado em IML",
-      "source": "TST",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHdFSmNNN3pLaHBLbHoxcGJnUDVDdDVqTmV1TEtXajF6SkMtemZTSHA1bGVtek9LdXJFOUhzX2hQRmVoMFpnMVVRUmFyVElsZTA4bWFnTGJ1LWNKOEY2dW11b3JFUWhtTVpfZlhGWmVlallZdDRtTDd5VFo4dGFzejlMQXZ1NzNaRmtvOFhlWmdqbkdKRk1nM0dEMWRXZW5GbE9ZZno4RWFwWmlFLW43OFhyRUlLQjBkMEtNczZhdGlPTHphUERkb0c3Z0d1TUppcC14b0l2UjdEanZpYTZN?oc=5",
-      "date": "2026-12-17T06:43:34.000Z",
-      "keyword": "manutenção de refrigeração"
-    },
-    {
-      "title": "Vertiv amplia serviços de refrigeração líquida na América Latina",
-      "source": "Revista do Frio",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWFhdEt4V1E5ZHZPNG9RUVZHSy1KZmFYY0hmZnM0b091Ujd4SnYtRFZLTEpqaDQ0YzhKMFNYdUg5bkFyby1wd2JsVW1qYlo0T09ZTk9JR3pfMnFtaHpIdEM3UHBoYWY0OHpqeFNlZ1BqRlRqaU1SaTdrTHB3UjRKVkJRaUNqSEYtb3RsRm5xR1hpQ3NiSWZXMnJ3?oc=5",
-      "date": "2026-12-16T19:32:44.000Z",
-      "keyword": "manutenção de refrigeração"
     },
     {
       "title": "Cibersegurança no frio exige atenção redobrada do setor",
@@ -51,46 +65,11 @@
       "keyword": "refrigeração industrial"
     },
     {
-      "title": "Plataforma Healthcare Management. Ideias, Tendências, Líderes e Práticas",
-      "source": "Revista Healthcare Management",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGRUV0VwM1h6VXc0WW5hS0hwWTBZcGJ3eVpxR2tpQ1QtaGtLVVFkd3VTclhmaW9tNHFuX0F6ci1wUGJ1YmEyMlFZRVJGWnVpeG1nQmRiOGJ1SVo2QVB0ZUtFQlk1V0w0Um9GbW9IdkVVMkFnQzVBdFZBMm4wNkd5MGptUQ?oc=5",
-      "date": "2026-12-16T11:46:10.000Z",
-      "keyword": "cadeia do frio"
-    },
-    {
-      "title": "Prefeitura e Governo do Estado oferecem curso gratuito de climatização e refrigeração em Ponta Grossa",
-      "source": "Correio dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTjBqM041TVhQcjQ4WklHLWNyMF9kXzk3d1NuRV9CMjBLWGlNcURRd3lGME5XWlZiQnJaUHI3Ry1lUUZlc1VBRTNxcXBwN0pyV3VtWEFDcFJaYWJxMVUxX0NYcDJ4RVVFNHFIcE9HcW5IN2hMTExsU0NOSDVzX2JZeGdpTktZWE5kMENIQkdlb0E0OE5pVWxKYkROaGU4Q1pVU01OVHFNUjJqRWxqcFM0TnhEV2NUNk5RYkt1ODNuSW1ZSzRIQXM4bDl2RUJnQzZ1?oc=5",
-      "date": "2026-12-15T21:08:06.000Z",
-      "keyword": "refrigeração comercial"
-    },
-    {
-      "title": "CADEIA PRODUTIVA: governo de RO impulsiona setor pecuário e amplia presença do estado no mercado internacional",
-      "source": "REDE BRASIL DE TELEVISÃO",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRG45QzlPYTQ4SVZYckV3dEp2TXM3MzlmTi1mdnV2dDZwa3hLSmNGWXVyR3NhZUN1a2lwRXBrcm1jaHpsbU1MUnZRVzBpdWdXdnpvYzQ5azVrdS1XemhLMEctYWJ1MGFRVW0taEpGNlJ6LTVBV3R2Q29qcmpueHh1SjN4UGt1QUhseWdLN09ZSDY3aWNiV1ZDYUU3bmZuU1pvS3o5Y1JTSERTUUNzRlZzcVdGMHdvVTRXRzJ3YUl5MEZxTlU3T0poM1M4c2w2QjdrYnU3bXpCczVVOEk?oc=5",
-      "date": "2026-12-15T20:57:07.000Z",
-      "keyword": "câmara frigorífica"
-    },
-    {
-      "title": "Tinto, branco e espumante: eis três vinhos da Ervideira para a mesa de Natal",
-      "source": "Echo Boomer",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3ZCLU9ZbE1QaHRCUVF6RS11dmdKSEZZQzc2U1ZXLVpfQ2dYa2xadVdEdUVNbXN0Z1ZGUnlsOUx1dlU1TDc0elBTdlhxSHBUa1RHR05URHMxRGRtNnB4clhfSG5ybkYxRTkwT05JWDZ1UkVLT3RHRTdSSTVKNXR3Mw?oc=5",
-      "date": "2026-12-15T20:30:40.000Z",
-      "keyword": "câmara frigorífica"
-    },
-    {
       "title": "Conheça 4 dos cursos técnicos mais populares no Senai e comece 2027 com uma nova profissão",
       "source": "FIEMS",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVh0YUtXR2pZTWpKTlI1SnZHaTVfdl9oVkgtWVVST0ctazJiWVFuSWZZQ3hHXzJXOFVqWFptV3ZnR3o3MVZBMlN5c2VaR1RTSXVadFRndy1Db0gtQmlHa3Y1MFBGTnpoTnNUa3B1R2F4WG5rNnFidlhmaUZZNVZPaVNXMWRFLUNXZzVHZkRlWEtqSEFDb3JjWHBRV3QtWkN4VnZaZFpiVVZOMFRhUTd4aGhrQmFFVjJZSEVrZm52czFwN3pxRkozNnZR?oc=5",
       "date": "2026-12-15T19:04:01.000Z",
-      "keyword": "manutenção de refrigeração"
-    },
-    {
-      "title": "Casa da Ínsua: quando o verdadeiro luxo é mergulhar na história e na vida de uma casa que marcou gerações",
-      "source": "versa - lifestyle",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOMGF3ZUFIbTluTDh2SnNrWHVsc0hua1VGMjltOC1VZUpxNFdtcHoxZm1VQlNIYmVndjE2TGpUZkN2T1lYVWxqd2ZnTGhwREZxaEN3VUpFWThCUnVqWXA1R0hXV2o1NFI1cVA2NzNmOE5zbEdYVzc5b214SmlVV3FTcm94LWJQeU5kM1o4dUFnalB4V0tkczBjNGtxaXV2OTUtTE1JWHROd0k3WFBFSkFoZmNJYWtxSmE4cTRBZFpqRkhXdjBtVkR2NElBR0lmSFlyTXE1TnlEU3VudVVwZzBNYk9kaC0wZXd6Rnd6UG9TSndZcVdSdHBvaEc3OERDU0FGNVR0YzRuTVA0ME5vUlRKMmM0Q1NNNG9Ka0I1ME80ajdrQQ?oc=5",
-      "date": "2026-12-15T18:42:55.000Z",
-      "keyword": "câmara frigorífica"
+      "keyword": "refrigeração industrial"
     },
     {
       "title": "Após aparição em Unamar, onça-parda é registrada em bairro de Cabo Frio",
@@ -107,6 +86,13 @@
       "keyword": "cadeia do frio"
     },
     {
+      "title": "Ceia de Natal: erros de conservação podem provocar intoxicação alimentar",
+      "source": "Portal Único",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN2R2ckpiZy1fS185VWUzdXVmb0V1d1IzLU5EbkU5WHRFMUcyN05MYnpITEhxWFNRNFdPSUk2akg2MHZLUVhmZ0J5SkdOR2ZkVVhCdmVJT2ZWdGhsb1VwaDRtX1N3SVkwUHdmZkdxMU9HUHRsWS1zQjFNS3YwVGJvN1VLaFRIVzFDNFNrREhVTy0yWUJDYlZ6U01jU2w?oc=5",
+      "date": "2026-12-15T14:35:10.000Z",
+      "keyword": "frio alimentar"
+    },
+    {
       "title": "Rede de supermercados abre 400 vagas de emprego no Rio",
       "source": "Rádio 93 FM",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTRxWlZMdWkyd0RMWWJScV9USUJJMjZOVXVLc3VOLWVxaFEzTzREbmJtVUZNdkJ4VDFaeEE3VW9jbUhCcG91MW40NXhqQzk2ZGpsTGU2UzRUS1J1MTBMaktPejJmcklUM0I4XzRETUotQzNGSFdJellMVWxoS3Vhb0FicWVfdW9WUUJBdGxpWFJtOFlLS3lYMWVYQVY4YUlhaVowazJQcjdDUQ?oc=5",
@@ -121,13 +107,6 @@
       "keyword": "cadeia do frio"
     },
     {
-      "title": "MBRF usa IA para reordenar rotas em tempo real em frota de 3 mil veículos - IT Forum",
-      "source": "IT Forum",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wejFhLUtnNVROLW5aNV9HX283RHljbjg4dGtrRExpX1BEQ2w2RXNScXJDOHJnOXJ5QVdxYVVCcmlpQUNLVU14SW05RW1tMFhfQmhNeE9rQ3NCSXNIMmdVYlc3ektzWHFCT0QtTdIBckFVX3lxTE5TX3VHMGVwOEFZVVlPYmgyd3o5RWNka3EycktEN2FvVkZhZWN6UUlKY19FT3JYUGZVUVR4X2N0VWNod3F1WDVSajBkQmN1R2FxeGtaZEJuSUFxdDlyWExQZlctZ0tTeDVUOUwyQkNLLXJLUQ?oc=5",
-      "date": "2026-12-15T12:00:06.000Z",
-      "keyword": "cadeia do frio"
-    },
-    {
       "title": "Açougue é autuado pela Agefis por mau armazenamento de 152 kg de carne e falta de higiene em Fortaleza",
       "source": "G1",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWnc0NFRhcF90RlpoWDdPZXF1QmptY28ybTNfbk9LWXpPNjNoQ2duUWhuZDFlMTJLY2kzM1dWelF2YUczNjMxbEx3RHcwblhxNjF1U25oR085QTJORDAzb0hNVXdjc1E5WWdIRHZqYmNHNDNzTDZSSXV6QXNvYmRBNTlyTHNoSE1aUDh3Rk0xTS1kMDB3YTRqeC16MWRvVmhiNm45OXNwdllsRUdSNmNIZTU0N0loM0VLZUZfMXFJbmhOU0QyZ2poMm5nVndyWldFLUhxYWZJRW9vdE1XNXdJQktRNG9Jb1lia3IzRndB0gH8AUFVX3lxTE41UkFOZURoQlZuckRqRUZWbF90eTFqd2ppOUlxZnNhZlVzR0Z0SWtTVi1jVHNVTFJfU19IUERhdVlFUk9FSTI1NEMydUQ0RTNaZEFja3lIdHJrbDJQcDFaeEkwMkE0T3hfblJlTGhPTHhVeXBBVGpNREtPaENtQkRPNXZ0ckRrbVV2S3pCUVpLLUNHTy1pOUN0VFFlUnlRWnp3Vnlaa0FLTG5vQnU4ZXdOYy1oSEFYdG9xN0lCam1fNzNHdHNuOF9LX1lvRS1lWXpUSHdyZkRCQkVDemdEOHpER0h1X0UzLXNBTFp0S1l3TmNGYmk5bmFtTkh4dw?oc=5",
@@ -137,13 +116,13 @@
     {
       "title": "Auxiliar de cozinha será indenizada em R$ 28 mil por condições precárias de trabalho",
       "source": "TST",
-      "link": "https://news.google.com/rss/articles/CBMi4glBVV95cUxPdjBrMnlqdkVOWnUwT1lsQlNYVGZoX18xUmZpUV9wbmtsaGE5cUdiTk5DR0RiWHVEc1JhSTlSdDgtZ3hxX3RrR1FOQWdocE9SSlZYdWtvNlo4WFg1d1ZJVzBkYUxpTWs4N2xVMWhMelZ1VlhYOG5qbVlDOWltRGdIaXZMYTFmSU84Z1phMWRFN0dZTmtBSWtVRTlSc1Q1ODNWU3FtbUd6bjQzUVZ6cVJJc3F2bXlFbzRNeGswajlnMng1WGI0TTV4dGhVNWpyU08yR0VwaC1BaTR5Rk5qVVIwV3JBYm92S1drZ21fZ3Z4VDZMY1R5cjIxN0wxTnFkY3hZR0xDR08xX2swNGFMU1BXUmhaOEh0MVVud1pBY3ZuN2xDWExaZ0JlZ20xY0NDUXpPQ1JNYUE5Wnhwblg5VjZ4cEZmZ3ZBVzAwRHduWWc1UWJWNEdZelJhR1Z2LWRyN3kxM2RvcFpMWFpZLUl4cFQ2MU96MHoyZEJKNDRWajNMV3NTSjJVMXN2WUc3cHZmejNPQTd2cDVCcUFKSXJIMjRKQTNHU2tjdUctckstc1U2WjBYVlc3aG1XSTdyN2hzeW9WOE9sTXEwd1Njd1JXOHBhZVhPemx4TnZQZWlfYXgtdFBhMFMwcVdKRUtlOHNxUnMzbDVYcHNiVVZHejgtTHpkU2FNZlFGUjZRcHpLTGQzbjNkUVhiN1hVSzVncGVBalczR0J1R3VsLWh3RW80cjlpVDU5dG1mODRoSkVqZXZ6TERNZzVtdE5vSmtSdjZLSG92b1NQWDZUWExzbVBBeGk2cXBpTU04a2JCcEF2bFc2QnNTYlJ4eE5yYV8xSUJpMDhSTDNkRHhOWU02cm5TaDFrWUEyRy1IbmFEZDFTTEdPZEdtdjdDNjdtNVJINHZMVFkxRlYzRERhNl9NM3BBNDVWTHhvMUhSUElHeHJ0SWpUczc3R3ZfMjlNWF91bUs2VFdrM1ZzaXMzdG1id2l6dmp5YUhrQnc3OFI1cks0THViMWhud2pQeUFHQUxBNzVPX1BJVWFrbEtaMEZVZWw0V2NOWGlPclgtdGM4Y29yWHIwcVVIeUQyTWZjM0tmT1R2bEYyRFE3eUJBYTlpMFRYaHNHNFhhUE42eWVuS1hjejZaTUE5R0lvVklkam9QY3lEYXcybzd3eEdSOTZCUEprRVdfNTlMNVlMMGtPTWtNUk1NQTZ1RlQ0WmowdVRuWHFnQmM5S3N6b0pncUVsT1BZZzJKeXRKUFhrLU91dGpPSUl2MXRVVlhpeWxUNG1rMjRlRFZwMzJZbTZ1QkdEQkk3NVdpY2lwYmpRMHRIY3NDNS1GSHhRU1p0Mkl0YWVLMklLVHlCeTFESGN4OEQtMllFX2docGQycUMyQkgwS0pWYUp5bllYWjE4UkFLd0VDZEM3d2hadDhQeEJIUjRhcjNEenRudGNzbFdYcG04cHV1UGZTOEVpenNHQThZMDQyaWVReklkeS00MU52M2ZFdzBZa2N1LWZSclk4LW94a0hiUGhLd3h0MFhER05EWkV4SXhIZlo4eERxT1pxbjFVWURVX1dYbnRWRzFBZ05JdXpsRE9HUTZuQ01seENEalRkQ2tDazYweG1HYUMtREROakxWMEJWaHltRXZ3bzZ2YzNNSlpHMVdJZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisglBVV95cUxNejg1bEFOSWFGaUFGWWI4Ym1FNFExOUh5Ml8zczA5TnhuODFEV2h1YlYzQ1k4Z3RqNWQ3TjFyZUpXaUZ4ZFd1Ui1LSXRmWUVDSnpYLW84LS1wUUNYTVFrM0NBNFh6Q2Q2Y1Y1NTRzc2FDUjR2VHlPRXpPeVVTSF8xZEhSc3pVWlc4RnBwMHBaYXRqSUZ1ZWZHVlo5WFJzWFNOQlNzUHE0c2dhMnZPZXJCVC01aUZDc0tlaVo1Njl2TGdWcXhrRHZoLTFJM2o4NmRzWjJXSVd3TE9UYzJzMUZTbTg5akxvMVI1MHhKeEdFYkpNV3FNc1FuNVBzVGVoclhPQmNaSy1HM1dPZ0ozbjVOcFhfSkMzTmNwcGM5U3Nxc1pvdk1TUUhkaGNvcVRGdEZlWkVIMlIyQk5Tc3prWk1HcGJzQXFKbEY5SGw4enRROTlJWVMwMmFOSDJ4UUFPczIycDA4aWNHUDBnVXY5M0NrdUJWUUM2eTh3Zk8wbEcyWFR4dHJqUU9XcEtHV19hcTB5SmNRWVVyNFVCUThfNm4xYmxDby1tcFRXNUlHZVNNNUU0d2Y4VXVkbzNiVVEwSXUySXhwZHd0SngxOEdwVEt1ZE1oYXJPVHotZUV0dk1BUFJ2SWR6WFBiZmMtNUdSWDVMRVhLS01lX09yRFNnT2V0QTlSUk1WTXlNUWNyeFdmZUUxRjRIMC11YVZIQWFUODdYV0JPS2N3LWZrTHY1UzVjOExEVnBWeDB6OGUxMEVpOFNETlR2YzFMSGY0c0thNFdCNzFDM25VWXVNNkVpX1Iyc3NBZGJUTEhNVUpLT3VNSFZuQ0kzWFpPLWgyd2ZnNU1ZMmdHOFRPbENYcVYyR080aG9FYjhEMHAtLUowbUpxaE5IbVd0eEs0ZTF5QUVfNkNDSll6WlZ4bmtocEYzZzVPMzRjcm5iWDNpRDB4bUdLaXRJZDZEcGR6cWJRYkNnRkdCd045dE5KQTVxZ1dZVHM5SmF4VmFsM0JidHpPZVBVUkVnU2FxRU05eGktNnl3ZVFiZ1FiX1g3VmdtQ2VpRWVZZEJHZTVaSTFCQW5yQWpuRzJhOURQd0pUZC1WaDdBSVRoZE1CWVM2MzhOem5CYXVDNDdTempjSS04Vl8yOXlKd1lNNEFBdW44VDY4LS1PUTlEM0pMNzh6VWZsdXhKLXFrZXVQemZlaVdUNEhOZVNTQnhCYTRFUV9WVmJyaUVLOVVYSUlqSkF1YUZmSUw5elp6Qk9OODI3czhKN01nSk51dWZZXzgtM2FhbTFRYUJqMWNPUlB6b1liTGJPYlRDT0hVVUI2Yk02a29wQ2NqMlpDeEdReTdOOHhjRGdRZjQ2M0NZTUM0eE1pMG5EZ0NQeHoxNWpqVW1Ra3lGNGdGV25ZRGpTZlM3NmI0aXRTSzUzZ3ROMVFMSVdfWDliVW14UHBDck1NcWlvcU4tdmZsT2lybXkwdmtPcGZxandzU19fZFo2blh6djJMOFhKQ2NyY2hCQUZJdGNqUldBV0VkZnhwc2lSUmk5bHpKSGhRbEVrTVpCNTVPbHQ1d295cmJzQ1lvRlhjYy1MV3VmNXU0U3Q3UTNmZw?oc=5",
       "date": "2026-12-15T08:00:00.000Z",
       "keyword": "câmara fria"
     },
     {
       "title": "Embrapa analisa quatro décadas de pesquisas sobre pesca no Brasil",
-      "source": "Embrapa",
+      "source": "A Embrapa",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMG8xaVVqVFlUMTBBMk41dUktbzVvb3FJQndCZ2N0X3Q5cDh6eENWNFppaklTV1BRZDg3bm1XZG9fWXFpT05udE5iZHl1YTdnUVpSaFlYd3JiR041NXlYVUV0ajdYT1RNYWtTejlmenE1OGVOVDIyRy1rRFMzZmR1VWNzNk5RSVFvTkttT2VZZWpiSW05U0tEZVpBbWt2a0lacmZZVjU0SVJKd1Y5VmRCd21vUDFIandJdjV3UXhHZmVSOFRK?oc=5",
       "date": "2026-12-14T21:04:03.000Z",
       "keyword": "cadeia do frio"
@@ -163,18 +142,11 @@
       "keyword": "refrigeração comercial"
     },
     {
-      "title": "Câmaras frias desabam e vazamento de amônia intoxica trabalhadores em frigorífico de VG",
-      "source": "Midia Jur",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajcwdWxIVkMxbnFUNk5LdXU2eWMwQ3RSc0hVOVcyNUhoVTJHWTR3UFVyWmJoRHI0TzFJSE5GaDVvclJyZkxBbXlHOTVVU0ktZm1BUUhITlE0dE1aeHRleDZiTkxyUm14cVA1VlJXN2tlTnRHRTNtX2RZN3JGdzNSYU1LOFBKX19WeEZCb2xVTThpbVRsSm9JYy1WM2VlTzRhRmpRWnZoMF9PdEJUbHI1dzRpbzN1M2JGNHV1OC15UW5GUjFxc0E?oc=5",
-      "date": "2026-12-14T14:04:00.000Z",
-      "keyword": "refrigeração industrial"
-    },
-    {
-      "title": "Firjan SENAI abre inscrições para cursos gratuitos em Três Rios",
-      "source": "G1",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdUFRN2NHcW1iaThTWmdBdm1TeDkyQXdRV01JNGJnR29Cd3pURXotNm55a3dDTFcwbF9Tc05pVHQ0dkdEUFZXbzBIWFNJVkJVMURQYnJNUmhERHZhM0ZIMS1TVGhlUTdyU2NMN1F6d0ltbE5RMjZua2hUUFE3OTZaRnNveXlhT2pkZVNWbmdoQmZDaUJyMHhGWEhCUENob2szc0VZcjZGaEprdUYxbGlfTFBYZWx4Sm1YdUJtSkRvZGtuWk9jbkVqTjJoRW1SMTJqWnpLSnJUcFNKMDBnWnNF0gHfAUFVX3lxTE11QVE3Y0dxbWJpOFNaZ0F2bVN4OTJBd1FXTUk0YmdHb0J3elRFei02bnlrd0NMVzBsX1NzTmlUdDR2R0RQVldvMEhYU0lWQlUxRFBick1SaEREdmEzRkgxLVNUaGVRN3JTY0w3UXp3SW1sTlEyNm5raFRQUTc5NlpGc295eWFPamRlU1ZuZ2hCZkNpQnIweEZYSEJQQ2hvazNzRVlyNkZoSmt1RjFsaV9MUFhlbHhKbVh1Qm1KRG9ka25aT2NuRWpOMmhFbVIxMmpaektKclRwU0owMGdac0U?oc=5",
-      "date": "2026-12-14T13:10:13.000Z",
-      "keyword": "manutenção de refrigeração"
+      "title": "Associação de Jacareí reduz perdas em 50% com apoio da Suzano",
+      "source": "PortalR3",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xUXU5bEtvckJ3Wkt4NjNqUkk1eF9ZdG5uOUdjMkk5RjIyTy04dDU5cmJrdnpYb2M3R0pqbTBKenpFdHJMRXFuWXZuTUVmSUpEQlVwcWFTdV81VmdmeFZOZTZOSE11dGcydG42aEZtTW5seXJtaHUxSElhSDg?oc=5",
+      "date": "2026-12-14T13:42:00.000Z",
+      "keyword": "câmara fria"
     },
     {
       "title": "Agefis identifica irregularidades em 152 kg de produtos de origem animal durante inspeção em açougue no Álvaro Weyne",
@@ -191,17 +163,17 @@
       "keyword": "frio alimentar"
     },
     {
-      "title": "Vistoria identifica equipamentos sucateados e risco de incêndio no Hospital Municipal de Colinas",
-      "source": "Jornal Opção | Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMFBFTXlfZ3hxcjV2SDhwbjFiNEJIQ3dPMk9WYkc0TzV6TUZVcnBNNkdwMGg5c0h5TmhMYy1JeEs3cUxlVGd0VHI0VnR2d25raFdtTVFJV3FCejQ5cEVtbDJ6YTQ4Y0o5UEtvQXY0YmhNQ2Y5WWVPcVRVZjFnTDFvYzk0T015Q2Q2cTV5eUc2TUFkajV2b2ItV0Vmb1lidk5tR3ZBZGJ2dmF6cTNabzZ5MkJpd1hiZ2Ntclk5NmZ2U3NzS25nUnBGcG1TQ3RqeS04bTNFWFFxNFpoYkhTcE9uVDhoTQ?oc=5",
-      "date": "2026-12-13T14:30:00.000Z",
-      "keyword": "manutenção de refrigeração"
-    },
-    {
       "title": "Incêndio em câmara fria provoca estragos em padaria em Criciúma",
       "source": "sctododia",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmVvNGhYSGgwY3E4aENlTHBKRnFNTUc2M1hSWXJkdmtjV2RHN1ZsZFA0TUdMWlFkbmZ2VU5UZDZCTVN6MDVhMzlJQXlWSlRnWWc2RkNvSm52a1RKUElQRmw4UzV4UzJOaVNBcXdhSHVJQV8xalZXdWVzSHR1NnVrZDV2R1ktM0JVYzZMRkpfSU9tWEhqNUxzOVZB?oc=5",
       "date": "2026-12-13T12:13:47.000Z",
+      "keyword": "câmara fria"
+    },
+    {
+      "title": "Funcionário apaga com extintor fogo em câmara fria de padaria em Criciúma",
+      "source": "TopElegance",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONE1rbzNra0MwN2FJajJwOWNjMW02dUYyX0ZEdFlWeGxWSE5aU1FXNGZ4MEtNOVU2Z3V2VUFWNXBGaWVJMC1taVg3cnZCQzlIYUxKZXQ4YmRtaFUzT0FyX1dfQ0ZOSE5XT0xKYjRwYUNCVnNSN05YaVI0OGNyMEFqUVphZHhkV1U3cFEyX1BZUVBveTVMNkUyZDRTTmRTU1p3NVVJWm1sQ2hocU5JZnJ4QzhyZw?oc=5",
+      "date": "2026-12-13T10:00:00.000Z",
       "keyword": "câmara fria"
     },
     {
@@ -212,25 +184,11 @@
       "keyword": "açougue câmara fria"
     },
     {
-      "title": "Vigilância Sanitária descarta 5 kg de alimentos vencidos em Cabo Frio",
-      "source": "O Dia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczRKUUhuVUd1a1Rsd0w4aG5UT0NWSDVScWlZRmNMOEZmYlY2bnd0S0swaVNNdElCUS1YUmx2cVMyUEJTZHhUblMwZzYxQ2gtNkNtS1ZhS1BGeThKYlNubEUydDFJZ0M5ajljYlFzTUJBejZ3RE9UX3pOc3F5THQ4NjlSUjNUYmdHYldmN2RKdW5NTmQ3V1E1eG5sb0lVYWxwTUpwa1gwWWlDcFhscGhhQ1pKTnIwQ2g5LUU0N200cnPSAcYBQVVfeXFMT1VlU2JyM01CUWZMcDFEOVlSSUQ5dW1ra1VNOGZKQkI5amlJS1hmM09IYW1TbGtVS285bnZaTWxGSVJzVFFwSVJ6d3RTTkRuN2NrMVB5Vk55Nkc0ZFlFSWNndFh1THB6VWVyd1FmamFHdmQ5aEMtQU9Ga1YyVklVOTZteGRBNHpxclZnTmUwdkZXN25WdTUyREllaS0yNXJueWZSN1NzZWdCY2NNNEpVd3h2WmtTajdNaXd0SFdYRExNRTQzcjZR?oc=5",
-      "date": "2026-12-11T16:18:00.000Z",
-      "keyword": "frio alimentar"
-    },
-    {
       "title": "O ano está acabando, mas as oportunidades, não! SENAI oferece mais de 21 mil vagas em cursos",
       "source": "Agência de Notícias da Indústria",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON0Y1ejBSVmZzT1ktT1NOZS15OUZSMWN0eUJjOWhjMWdJUFI0eWdObGtUQTRtSS1sakt4SGNiTENzQmwxeE43X1NreGtxeVozdXVvQjRIY1ktSkEtZ3luOThlakR0Z3R6MHRLTWVuQjZQWGVaeEZLTnpQZEZyci10QWVjdGM0SndvcFVlVGJPcUtXUS1wN0ZtOWZ5RFBaSFpNNHEyZnVuN0NBakpjOVhEaWxiZXFJZllBU1dZRTdGN1dsbGVkakZITXJtMWlXUXB3WUl0cDNBTS1KNkdKd1pNT3FsTTA?oc=5",
       "date": "2026-12-11T11:02:17.000Z",
       "keyword": "refrigeração industrial"
-    },
-    {
-      "title": "As autoridades apreenderam quase 4 toneladas de carne e vísceras de búfalo e vaca, suspeitas de terem sido contaminadas com produtos químicos.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlR3MXhzUmlxSmozbzZXM0lyaVZ2bjlYUXZOTXExZzRaNjMyVHItZmJwcTZwMml4d2tzOFRFOXNkWnhQeC1RUFloOVdmc2FUNVNoVW9SN3FYdG9FZzRjS0ozWUV6bjFyTnNzMVl1Nm9qbHNLMWlIWHZKeDhlNS1aREVqMU9ZYXI0bmpaUQ?oc=5",
-      "date": "2026-12-11T08:00:00.000Z",
-      "keyword": "câmara frigorífica"
     },
     {
       "title": "Danfoss instala linhas de trocadores no México voltadas a data centers",
@@ -254,20 +212,6 @@
       "keyword": "açougue câmara fria"
     },
     {
-      "title": "Fiscalização apreende carnes, linguiças e queijos no Mercado do Porto",
-      "source": "VG Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1NnUU1uUEVMa0x0cnVVaGZnVDZ0SFZibF90NXRkUHBJU0dqM0RqM1ZEdHFHdDR5SnhuRVZYbjd3eHN0cWkwUjFDb2NJOV9tQjluNzEtZ2JVWEFvQzJ4TXBWZm9KLUcwcGEtVk90SzRwQ0pWY1prM00wZ3hXT3ZJUU1aeVZSRnlvUWtCQ0tPZmIwT3lSVE5fZE9JWmt3RGl1MWFKVktUQkYwSW9ZdGptSFk2NA?oc=5",
-      "date": "2026-12-10T18:48:00.000Z",
-      "keyword": "açougue câmara fria"
-    },
-    {
-      "title": "Carnes e queijos são apreendidos em condições insalubres e irregulares no Mercado do Porto em Cuiabá",
-      "source": "G1",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1FnSnBYcFBGZkVsVXhZeUxzSnFaTDJ0RmZpRmF4LTdHeHppWXVJc240cFhWZTYxNXJ4Ml9OelM4bXljekpJUEVkNHhNS0pmbVJ0eDQ3bVhNM2tqZjBKdUgyWEpxc1BoNGF1elF0Sl9fRHFoMEU2emYzNF9QX0d6LTFDMTF6dVllUTdOQU0xN1QyRzIycXFrYlpEeUhkZmdZWDZ1d0tsVkpOVmpJYkUyaUlZVUc1MGVaYWZ0Wm9RSGJSQmt3RWhBYlpnLURCeTNyQUlFOUcxVDZsUkthYURwMNIB7wFBVV95cUxNWmgwOFR1VjNpQUZwWDRvQi01WUhqZkpUb05lSnF2a2ZDeWc5T01nREh4NkxxQ2JLeng4a3pTUzhPeW16SklBT1ZOR2dyS0hULWt6bVJibk9FQ2k2aE1BRnRhT0NJTE8zbThodzJaZnU3c1FvSnFkUnNtRmpSUkZxTC1pcEp2dUllbkE1UzRpOFBJOThHdk02VE0tQWlGV3BNakE3dVU1OG5SQXhQTHJHd1R5dkRraHY5NEVKNlZnYTZyMlB0NWdUSFFvblduc0JhUml1RFNKeHBYZzlUd3NScmc5Q1BkQjN3amlyTHFxVQ?oc=5",
-      "date": "2026-12-10T18:45:38.000Z",
-      "keyword": "açougue câmara fria"
-    },
-    {
       "title": "Prefeitura de Cabo Frio fiscaliza condições sanitárias de restaurantes e comércio de alimentos da Praia do Forte",
       "source": "Prefeitura de Cabo Frio",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORFlfM2l3UmZJN2FFMF83N2k2QmsxTGFEWkgxV0hzTkZKS0dxRXhuTVlVN0hnY0tEMm80V011anZWYTFJZ05yTkNpOTBRWE1XbXZXR3l4VmpsWmxtSzRwQTNUanU4eXJkb2t5RkxpaThlMmJJQkxOcG43UEplNHZseFFFeHhLeDliVllzTThPekF0X3F3MWdCcDVlbnJrWkFhbWk3TExPeF9JR3FBWHZ5bXFUMDB2X0RGUll6UXl0U25naW5EUXRzTWFVYUpmZlNqSzdEcmwyQktzR1hJTVVWN09Jbw?oc=5",
@@ -275,18 +219,11 @@
       "keyword": "frio alimentar"
     },
     {
-      "title": "Final Explicado O Criadouro: Russell consegue escapar vivo?",
-      "source": "Cinema de Buteco",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnNYeDItNjZELWpZNVBMaThoV3dkU2FsSHRucEtfeU1jd29OdC0zb3NKUGQ2SWJ3RUJQeFFiQUNDNnhDNU9OaTRlUnV6QV9YZWNHaXdGaG9obmpyN1Z5RnNLaVhWMDJSeTZzVUI0VHFfbDNBYjc3SlozWTJCN05JbDI0VWhCLXdkVkl0NUNScDktMXVFS3RSaHQxVl9oc1lh?oc=5",
-      "date": "2026-12-10T18:06:22.000Z",
-      "keyword": "câmara frigorífica"
-    },
-    {
-      "title": "Sine Manaus oferta 443 vagas de emprego nesta sexta-feira, 11/12",
-      "source": "Prefeitura de Manaus",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rdXgwOXRtMVJZZzFDbWt1VnpGbjRPeHM3RWRsQW81SS13MW50UjVKYXV0NkI5b2d0dGRwMlRCbGZyS1VkYmhjX3FFT08tNDdBYndLSnZ4b0hyMGluN1RYVGtKdUhnWXJSa1AxeDFWNUI4ZHVnYWY2OEtJMA?oc=5",
-      "date": "2026-12-10T17:24:00.000Z",
-      "keyword": "manutenção de refrigeração"
+      "title": "Ataques cibernéticos na Europa acendem alerta para o agronegócio brasileiro e ameaçam a segurança da produção de alimentos",
+      "source": "Portal do Agronegócio",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOMTZ0UzZyeGVmN0ExZFZZQV92UFdnbXBkZjZYdVhtMWRrb2tUY0ZCNlBsOXdod04yTkRIS2hyT1o2NVFjNTF0SEpUTGdUeU1ZeDVWYjE3MkF4eHVrc2wwY3dpbjJ5V1pUVGpLbjNlR2FxWUprcE1tUmdFejFKU1AtRXp3QUJMVkdDMG9Bc3RTQ2xRSnl4UGo2d19wQ0cxUEQ3U3pNWGFVNmszTjJJVUtsMHZfVlRVZWh3ajdNMmNiQkpVc3hTc0JnR1R3MzlTRVBmY2dwLXlRV29LUnR0bHQ1dVZSYTRRdHBwRjEtMnd2WWZTT1hndTlITEN4VEFGa3c3ckRPYTVrNk80Q3VVeTdwWFIwU0F0M2pqN3NFUWFEQlRHQQ?oc=5",
+      "date": "2026-12-10T18:00:00.000Z",
+      "keyword": "refrigeração industrial"
     },
     {
       "title": "Açougue é interditado por condições insalubres durante fiscalização no Mercado do Porto",
@@ -317,11 +254,11 @@
       "keyword": "refrigeração comercial"
     },
     {
-      "title": "Sine oferece 292 vagas de emprego em Várzea Grande, sendo 213 destinadas a PCD",
-      "source": "Prefeitura Municipal de Várzea Grande - Página Inicial",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNald1M2JPSThlZnlOZTR2ZFdKN19qYlR1ZWhSNnRVUDZSbTNDXy1OMDlnU3Y1RDNPYjd5ZFY4QjdYSTVpVXM0bGhkREFFU0U5Q1BoalZCSjVGNWc0Rmoyc3VGUUdRSlVuZWtydXBYdS02U0hRaDIzclRXNVJYN1FoUWQtZWZoYTBPMUF5Q3lWeDdqSEQ1TThZQUxtZk80QWlXYTdfWWxmZGgyM0pIQmdzLWg2eUI0SUdLZmNZRnRvaTZHNE9kX1E?oc=5",
-      "date": "2026-12-09T18:43:34.000Z",
-      "keyword": "manutenção de refrigeração"
+      "title": "Avanty Atacadista inaugura loja em Cachoeirinha",
+      "source": "Grupo AMANHÃ",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0JyM0d5SGZ5VFRrWXpXWjRZVDJMYnUwcWdERXR4UnlIR25FZTdFRGtkeDB5UHZfeE1kRFFNVkwyYi0xZkhMaWlpMXdCTUd2UlJFeG1vb1poS3pmMnVhTE9qVElzMmxiU3VseldvVVBhd0dkWTdPd1hua09MZFNweTc2Yw?oc=5",
+      "date": "2026-12-10T08:00:00.000Z",
+      "keyword": "açougue câmara fria"
     },
     {
       "title": "Thermomatic aponta desafios para 34 mi t de carnes em 2027 na cadeia do frio",
@@ -338,20 +275,6 @@
       "keyword": "refrigeração comercial"
     },
     {
-      "title": "Samsung compra companhia de sistemas de refrigeração Modexus por US$ 14,5 bi",
-      "source": "Valor Econômico",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1hYbzA5YVFhRkdZWXBDQ1pWWEZqVmFJTlpPQ0Y5VERjd29zZ0ducGFQQ29SUVR1bjFaTjNrS1YzWC1LMWlZR1R4WDVtOWNjSUd5aW5Pa2Z4SDluTUkzNXdDb2tVRWQ5OHMxMXNkTjlHVWJGODFxN0lMUk5WaXpHRjZBbjRDLUpOOUxHc1NoanZuUk1xOENTS28tdFQzTjFZdXJWVzlEcWFQSG9hMUM2UmR1bWdCenpVRnFMbzc3QnZjMVVSM2NhSUdVSU_SAdsBQVVfeXFMUHB0ck9CUXdMYUhDWjhlT0V5aGdFODdVcmVHaVZWRllzRUk2Q3FJbmw0ZUtwcTQzMjBZMy1xTHZ3bTNrUEtoM3JJYzU5amNPZWpzTEdzWGRIZXdhVGVtR0Z0OU15NF9paWxMMU9lcWRnZzJ6cmJRTk1sNy1STDJ5NWhGZlk0SHFicHVxZDlIS3RtMUNyZXByclRIN1gtOGl6VG5UdVZlYmo0UkNpcmlaRHFBc01BM0EwYThudmt3WXBtR29zanFMNUdsWnAwdGFNdGo0UWlBeFhCdTdz?oc=5",
-      "date": "2026-12-09T14:15:09.000Z",
-      "keyword": "refrigeração comercial"
-    },
-    {
-      "title": "Caminhoneiro morre em tombamento na BR-376 em Ortigueira: carreta frigorífica carregada de frango saiu da pista no km 323",
-      "source": "Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONktXMUc3VEJaUHBoZm9jdzkxck1KdjZKMHFxY0xFdVdxNGJXTV92Y3lzRmUxck11cTBheWFJR25qanFXeFNJWjJza1JyaUZiU2ZCTXJFMHhmVEJCb296dE5Yb05Kb3RNWnRjRXNHa1NYbDNFUVlrN1lkRW9WUlFJS0RrMVhZdw?oc=5",
-      "date": "2026-12-09T13:43:51.000Z",
-      "keyword": "câmara frigorífica"
-    },
-    {
       "title": "Barter abre novas oportunidades para produtores de limão",
       "source": "Agrolink",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFJUZTIteDlMQjF0ZWQ2NkpSOWhuVDU0QVpnbktVV2cxeFdQcHdtZ3drOUYwNk9lUlB4TGJqbGthek44emdnSTFlWXVZUDh0Y0V3M00wdFJPYmktRDJjYVZ5Z1pzWEVESVNJVk5NTmNPdzhkUXhZZVFvQllqVXZvUzhQUTY3WW5CZnVDSWxpMWdNeDZJOGxUN1RDeXR3MnhEdW9hVXJ4R2k?oc=5",
@@ -359,25 +282,11 @@
       "keyword": "câmara fria"
     },
     {
-      "title": "Prefeitura de Marau realiza formatura de cursos do programa RS Qualificação Recomeçar",
-      "source": "Prefeitura de Marau (RS)",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZFpad20tNW4ycXYyZXVkMEItWVZaWnhBaGhTNEpKX0tMcExycXM5SjA4UnV0MHVRUUZpdDNmWmlwT1ZHV0syNkdCdUFUYndFa1Bkc09XbHRWN0NjQzZYV0NjUktaR2tOVTVCYkVELW1mNTdfeXJJcDRhU3FxZGdaWnloajhncXJFcFpyNGhTYVlKVmxNdkk0T2ZWdFFiZFp4T0gtM05SbWZTRFRPVGpmemJKWUpzSUtXNnBXUEdBMXJ3ejc3X1UyanRNZVg?oc=5",
-      "date": "2026-12-09T12:16:11.000Z",
-      "keyword": "refrigeração industrial"
-    },
-    {
-      "title": "Gelo e condensação elevam desafios operacionais na indústria de alimentos",
-      "source": "Sala da Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakpEbDRvbllSTGpXZ1N3bGo3c09GSllDSFI1UldMZGcyakVDbE8tNkpFNDhvTTg3b3NSdk1jWDBmbk5DaGJCZW94cldmWGtmcFloNTVFaWtYMFB1WlhiYlJHVEZzbDh5aGhxOG12YWZNVHZBeWkxd1FLaWlBR3ZmYURaZFFQTTJEUGp6Skx1ZGlrcVM2RDFvS21ZbTlnb1VsSE1iZ3R4OGZGZ2dGcklXYTdSMGFvMzJlWmJTWS16aG8?oc=5",
-      "date": "2026-12-08T11:15:36.000Z",
-      "keyword": "cadeia do frio"
-    },
-    {
-      "title": "Gama, Itapoã e Fercal ficam sem energia nesta terça (8): horários e endereços",
-      "source": "soubrasilia.com",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ncjdxeVZlMzlCOXVKNWxGcWV2NEtrYlhWMk41Zk9TdFlJWmRiNVlxWFp4OXVMQ0VZbGdielk0cWVkZ1VKQUctRVo1Q3pGX21NOFYzd0c1Y0tQU2FiUlhPcE1MQzZXd2JidldwU1BKYktiVnk0eGE2ZV9pYVI?oc=5",
-      "date": "2026-12-08T10:01:34.000Z",
-      "keyword": "açougue câmara fria"
+      "title": "Samsung compra companhia de sistemas de refrigeração Modexus por US$ 14,5 bi",
+      "source": "Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb1hYbzA5YVFhRkdZWXBDQ1pWWEZqVmFJTlpPQ0Y5VERjd29zZ0ducGFQQ29SUVR1bjFaTjNrS1YzWC1LMWlZR1R4WDVtOWNjSUd5aW5Pa2Z4SDluTUkzNXdDb2tVRWQ5OHMxMXNkTjlHVWJGODFxN0lMUk5WaXpHRjZBbjRDLUpOOUxHc1NoanZuUk1xOENTS28tdFQzTjFZdXJWVzlEcWFQSG9hMUM2UmR1bWdCenpVRnFMbzc3QnZjMVVSM2NhSUdVSU_SAdsBQVVfeXFMUHB0ck9CUXdMYUhDWjhlT0V5aGdFODdVcmVHaVZWRllzRUk2Q3FJbmw0ZUtwcTQzMjBZMy1xTHZ3bTNrUEtoM3JJYzU5amNPZWpzTEdzWGRIZXdhVGVtR0Z0OU15NF9paWxMMU9lcWRnZzJ6cmJRTk1sNy1STDJ5NWhGZlk0SHFicHVxZDlIS3RtMUNyZXByclRIN1gtOGl6VG5UdVZlYmo0UkNpcmlaRHFBc01BM0EwYThudmt3WXBtR29zanFMNUdsWnAwdGFNdGo0UWlBeFhCdTdz?oc=5",
+      "date": "2026-12-09T08:00:00.000Z",
+      "keyword": "refrigeração comercial"
     },
     {
       "title": "Cuiabano vence reality nacional de climatização e fatura prêmio de R$ 50 mil | HiperNotícias - Você bem informado",
@@ -387,32 +296,18 @@
       "keyword": "refrigeração comercial"
     },
     {
-      "title": "Corpo de ex-deputado fica em câmara fria à espera de decisão judicial para cremação",
-      "source": "Estadão MT",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYmxFV1N5Z29mUnFFWmJnM3NTeHB0cnN3Uzl6QUU5TFNlU2t2WU90YVF3TV9Jemxtd1VkdENqWjZ2elhZdkNTempCUkdkM2lZWUNtcnFSMDJXc2tVclA1ZElBUEpiYnhiTmFDaWZteTM2NUFKTXhJZ2JyMXAzWUtMNEljSFN6eGUwWlVsR01vekR5bWswV1BpTmw5d01HTHA3UnRJb0pUZEhVUmhCQWdud2phUVVUVU1PZnRWb3FHd29veWstOXNSaG9STTdMXzJR?oc=5",
-      "date": "2026-12-04T16:48:00.000Z",
+      "title": "Bombeiros acessam câmara fria após incêndio em Belo Horizonte e não descartam novas vítimas",
+      "source": "Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSnJxeC1JSUN5Q1A5VC1WNUtuX2kxeE1hQV9hc2xNbFFKV2MzRmY1SXFjQjJPZnc3UGM0MDJKSzRzdkZKU0M4eURjcWR5b2JHc3JLMkQ3S0pEeW1ESFBpREJrc204V2todTJ1VE5OM3dGdUd3eTFDN25pMS1NeG1SanYzM2JkS1pEQ0dRZkZSS1p6Y1hVR2M5eTIyV1FqSmtMVFFPamZsQTE3T1Z5WU5iS2YyeXA5MXVPT0VVUGFibzV1YWJnMTdYbG1ZZ0NZY3JMcXFvVg?oc=5",
+      "date": "2026-12-05T08:00:00.000Z",
       "keyword": "câmara fria"
     },
     {
-      "title": "Corpo de Jajah Neves segue em câmara fria e cremação depende de autorização da Justiça",
-      "source": "Fatos de Mato Grosso",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGJCeFBWblBZMXB4RXJUcFRYcGZmeml5WFhEeHlPRG5lb3U5bWZUa3FyV3QtOURCZndlbGhYbXN3dnlreVNZZ0ZFWVJyWDZjM0xCVmpYQVJhQjlUMGdMbm12cVBGMVROMW83ejlCbnN4UVMtajJBNEdKeTdwWGNsV3N3Q1FmVzdGM0p6RjVQR2xYWkNYd18zWkFrT3dWMU9IRk9PdWJNdVlaV0VsTkp3dTlnT2tEMmpGd0dmc0g0QVFZRUlwaGsxRTBCdFpPYVpLNnhB?oc=5",
-      "date": "2026-12-04T08:00:00.000Z",
-      "keyword": "câmara fria"
-    },
-    {
-      "title": "Bombeiros enfrentam dificuldade para acessar câmara fria em buscas por vítimas de incêndio em BH",
-      "source": "O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTNVQmNwR0JXblRsNHdfaE5Qb01MaTBqbktIbUdpeE9yTjVKb1hwN3dsNEtFRWdTNnQxcDdhWktBeEwxUXlpYTFCVl9GSGR3MnFiYXRtTmJWSWloRGp3WmRDLU9HVm1vbEx6Z0dYRDFTY3d2RVdGbnZBSHd2THlZRWh5dXBUWE5zQ01SeERRTWN4a2s0M042U05Ib0o5M1A5Q3RLOVN2TXVrMlRsdDJOQWtxNTNNUzVwelpRWExLUExnVjBYMnRmcE5QRUlhZEFJem1GSXNLSQ?oc=5",
-      "date": "2026-12-04T08:00:00.000Z",
-      "keyword": "câmara fria"
-    },
-    {
-      "title": "Café Quente & Diário Oficial Frio: Mulheres que têm nome",
-      "source": "Comex do Brasil",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVhEVDZxVTFoaF9oS0FOTHdnUW5rd1lqQzF4RUVuSHpweVBJYVVmaDVfRk9ZWVRzb1V2TkliZ3BUQ3FfdG9PUG5pbUd1TC15WEw5YUNqdDY1b0JveEpiMTFCZDhHaGM2by1ZZ2xfR2NZSllOUktWZ21QamlaZ0tyMDdSbW1sV2s?oc=5",
-      "date": "2026-12-03T18:50:16.000Z",
-      "keyword": "frio alimentar"
+      "title": "Bombeiros não descartam encontrar novas vítimas em incêndio no Supermercado Assaí, em BH",
+      "source": "BHAZ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTERxWnAyYWlvTVJzSmdVOU9GYzA3a0R2MTNFRWd3MXYwQ2wxLWJHcjdIelJIOHlYeDZGblY0Y1JmV2IybWdQX0V3cHdSNi10SjNKaWZ1Ry1oSm1mX3l3dkEzS1lvV2JVOTdOLUFGbVFjdFNHZ055RGRNLUVNbEwxWE5jY0I3aGRmOGZkN1FvdlZ3dw?oc=5",
+      "date": "2026-12-04T21:46:00.000Z",
+      "keyword": "açougue câmara fria"
     }
   ]
 }
